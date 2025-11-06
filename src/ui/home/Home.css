@@ -1,0 +1,15 @@
+.container
+{
+  border:1px solid black;
+  width:400px;
+  height:200px;
+  margin-left: 800px;
+  margin-top:250px ;
+  
+}
+.inputlabels
+{
+  padding: 10px;
+
+
+}
